@@ -53,28 +53,35 @@ url = "/posts/"
 weight = 3
 
 [[menu.main]]
+identifier = "photos"
+name = "Gallery"
+url = "/photos/"
+weight = 4
+
+[[menu.main]]
 identifier = "categories"
 name = "Categories"
 url = "/categories/"
-weight = 4
+weight = 5
 
 [[menu.main]]
 identifier = "tags"
 name = "Tags"
 url = "/tags/"
-weight = 5
+weight = 6
 
 [[menu.main]]
 identifier = "rss"
 name = "RSS"
 url = "/index.xml"
-weight = 6
+weight = 7
 
 [taxonomies]
   category = "categories"
   tags = "tags"
 
 [params]
+ 	mainSections = "posts"
 	abbrDateFmt = "Jan 2"
 	author = "Vishal Kumar"
 	brandIconFile = "images/brandIcon.svg"

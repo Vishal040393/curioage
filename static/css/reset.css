@@ -5,7 +5,7 @@ html {
     :root {
     --bgcolor: #fbf1c7;
     --dimcolor: #ebdbb2;
-    --fontcolor: #3c3836;
+    --fontcolor: #000;
     --linkcolor: #ff4545;
     --visitedcolor: #ff4545;
     --precolor: #fff;
@@ -18,7 +18,7 @@ html {
         --bgcolor: #222;
         --dimcolor: #3c3836;
         --mutedcolor: #bdae93;
-        --fontcolor: #ebdbb2;
+        --fontcolor: #ddd;
         --linkcolor: #ff4545;
         --visitedcolor: #ff4545;
         --precolor: #fff;

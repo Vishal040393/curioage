@@ -8,8 +8,8 @@ I am **Vishal**, a researcher by profession. In addition to research, I am a hob
 **Postdoctoral Fellow | National Taiwan University, Taiwan**
 **Employment Gold Card Holder (Valid till May 2028)**
 
-📧 vishal040393@gmail.com
-🎓️ [Google Scholar](https://scholar.google.com) | [LinkedIn](https://linkedin.com/in/vishal-kumar-01816b34) | [Blog](#) | [ORCID](https://orcid.org/0000-0002-2374-0568) 
+📧 vishal@curioage.com
+| [Google Scholar](https://scholar.google.com) | [LinkedIn](https://linkedin.com/in/vishal-kumar-01816b34) | [Blog](#) | [ORCID](https://orcid.org/0000-0002-2374-0568) 
 
 ---
 ## Education
